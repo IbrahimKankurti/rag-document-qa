@@ -6,7 +6,7 @@ Ask questions about your own documents and get answers grounded in their content
 
 ## ✨ Features
 - Ingests PDF documents and splits them into chunks
-- Embeds chunks with [embedding model] and stores them in [FAISS / Chroma / ...]
+- Embeds chunks with [embedding model] and stores them in FAISS
 - Retrieves the top-k relevant chunks for each question
 - Generates answers with [LLM] using the retrieved context
 - [Source citations / chat history / UI, if applicable]
@@ -20,12 +20,11 @@ Question → Embedding → Similarity Search → Top-k Chunks → LLM → Answer
 
 ## 🧰 Tech Stack
 | Component | Choice |
-|---|---|
 | Language | Python |
 | Embeddings | [ ] |
 | Vector store | [ ] |
 | LLM | [ ] |
-| Framework | [LangChain / LlamaIndex / none] |
+| Framework | [LangChain / LlamaIndex ] |
 
 ## 🚀 Getting Started
 ```bash
@@ -41,7 +40,7 @@ python RAG-Application.py
 **Document:** *Attention Is All You Need*
 
 **Q:** What is the main advantage of the Transformer over RNNs?
-**A:** [paste a real output from your app]
+**A:** 
 
 ## 📁 Project Structure
 ```
@@ -51,6 +50,11 @@ python RAG-Application.py
 └── Attention All We Need.pdf   # sample document
 ```
 
-## ⚠️ Limitations & Next Steps
-- [e.g. PDFs only, no OCR]
-- [e.g. add evaluation, reranking, a Streamlit/Gradio UI]
+## 🤝 Let's Connect
+
+I'm Ibrahim, and I enjoy building with LLMs and RAG systems. If you have feedback, ideas, or want to collaborate, reach out.
+
+https://github.com/IbrahimKankurti
+
+⭐ If you found this project useful, consider giving it a star!
+- 
