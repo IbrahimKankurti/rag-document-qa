@@ -40,7 +40,8 @@ python RAG-Application.py
 **Document:** *Attention Is All You Need*
 
 **Q:** What is the main advantage of the Transformer over RNNs?
-**A:** 
+**A:** <img width="1917" height="973" alt="image" src="https://github.com/user-attachments/assets/7457da11-f9d5-4da1-8656-14b984d725f2" />
+
 
 ## 📁 Project Structure
 ```
