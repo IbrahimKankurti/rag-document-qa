@@ -54,7 +54,6 @@ python RAG-Application.py
 
 I'm Ibrahim, and I enjoy building with LLMs and RAG systems. If you have feedback, ideas, or want to collaborate, reach out.
 
-https://github.com/IbrahimKankurti
+https://www.linkedin.com/in/ibrahimkankurti/
 
-⭐ If you found this project useful, consider giving it a star!
-- 
+##⭐ If you found this project useful, consider giving it a star!
